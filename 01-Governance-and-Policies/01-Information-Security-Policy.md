@@ -35,7 +35,7 @@ This policy applies to all 145 employees, contractors and third parties who acce
 | `kp-kyc-kyb-s3-prod` | KYC/KYB document vault (400,000+ documents) | Asset 03 |
 | `github-terraform-prod` | CI/CD pipeline and production signing keys | Asset 04 |
 
-Third-party platforms (Smile ID, Zendesk, Snowflake, Stripe/banking rails) are in scope through Section 4.8 (TPRM).
+Third-party platforms (Smile ID, Zendesk, Snowflake, Stripe/banking rails) are in scope through Section 5.8 (TPRM).
 
 ## 4. Roles and Responsibilities (RACI)
 
