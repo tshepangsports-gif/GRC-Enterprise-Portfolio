@@ -46,3 +46,16 @@ flowchart TD
 
     style GRC_Cycle fill:#f8fafc,stroke:#334155,stroke-width:1px
     style IR_Flow fill:#fef2f2,stroke:#991b1b,stroke-width:1px
+```
+
+---
+
+## Document Index
+
+| Doc ID | Document | Path |
+|---|---|---|
+| KP-POL-001 | Information Security Policy | `01-Governance-and-Policies/01-Information-Security-Policy.md` |
+| KP-IRP-001 | Enterprise Incident Response Plan | `01-Governance-and-Policies/02-Enterprise-Incident-Response-Plan.md` |
+| KP-RSK-001 | Enterprise Risk Register | `02-Risk-Assessments/01-Enterprise-Risk-Register.md` |
+| KP-AUD-001 | NIST CSF 2.0 Gap Analysis & POA&M | `03-Compliance-Audits/01-NIST-CSF-2.0-Gap-Analysis-and-POAM.md` |
+| KP-TPRM-001 | TPRM Assessment – Smile ID | `04-Vendor-Risk-Management/01-TPRM-Assessment-Smile-ID.md` |
