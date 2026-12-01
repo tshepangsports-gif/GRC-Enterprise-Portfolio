@@ -7,8 +7,7 @@ Company Overview: KalahariPay Financial Technologies (Pty) Ltd
 | Company Size | 145 Employees (45 Engineering/DevOps, 30 Operations/Support, 25 Sales/Partnerships, 45 Corporate/Legal/Finance) |
 | Stage & Maturity | Series B Growth Stage — rapid feature deployment, transitioning from ad-hoc security controls to formal enterprise governance |
 | Business Model | Provides white-label mobile wallet APIs and merchant payment gateways for retail enterprises and micro-lenders across Southern Africa |
-Core Technology Stack
-This architecture provides concrete assets for your risk register, access control policies, and vendor assessments.
+| Core Technology Stack | This architecture provides concrete assets for your risk register, access control policies, and vendor assessments. |
  * Cloud Infrastructure: AWS (Primary region: af-south-1 Cape Town; Disaster Recovery backup region: eu-west-1 Ireland).
  * Compute & Containers: Amazon EKS (Kubernetes) running containerized Go and Node.js microservices; AWS Lambda for event-driven webhook processing.
  * Data Storage:
