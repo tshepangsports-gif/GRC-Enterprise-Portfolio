@@ -46,18 +46,3 @@ flowchart TD
 
     style GRC_Cycle fill:#f8fafc,stroke:#334155,stroke-width:1px
     style IR_Flow fill:#fef2f2,stroke:#991b1b,stroke-width:1px
-
-GRC-Enterprise-Portfolio/
-├── README.md                                                     # Executive overview & architecture (You are here)
-├── COMPANY-PROFILE.md                                            # Organizational scope, AWS stack & crown jewel assets
-├── 01-Governance-and-Policies/
-│   ├── 01-Information-Security-Policy.md                         # Enterprise ISMS charter (KP-POL-001)
-│   └── 02-Enterprise-Incident-Response-Plan.md                   # CSIRT roles, severity matrix & breach SLAs (KP-IRP-001)
-├── 02-Risk-Assessments/
-│   └── 01-Enterprise-Risk-Register.md                            # 12-scenario 5x5 risk register & treatments (KP-RSK-001)
-├── 03-Compliance-Audits/
-│   └── 01-NIST-CSF-2.0-Gap-Analysis-and-POAM.md                  # Readiness scoring & remediation roadmap (KP-AUD-001)
-└── 04-Vendor-Risk-Management/
-    └── 01-TPRM-Assessment-Smile-ID.md                            # Tier-1 vendor review, SOC 2 CUECs & DPA conditions (KP-TPRM-001)
-
-
